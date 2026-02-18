@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Murid - Persona Research & Consulting</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,900;1,900&family=Montserrat:wght@200;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --midnight: #2e1a47; 
+            --warm-ivory: #f7f3ee; 
+            --sand-gold: #bca37a; 
+            --charcoal-soft: #333333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--warm-ivory);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--charcoal-soft);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        header {
+            padding: 4vh 5%;
+            border-bottom: 1px solid rgba(46, 26, 71, 0.08);
+            text-align: center;
+        }
+
+        .brand-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(20px, 4.5vw, 42px);
+            font-weight: 900;
+            line-height: 1.1;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            white-space: nowrap; 
+            color: var(--midnight);
+        }
+
+        main {
+            flex: 1; 
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            max-width: 1100px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 0 5%;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .info-side {
+            padding-right: 40px;
+            border-right: 1px solid rgba(46, 26, 71, 0.1);
+        }
+
+        .tagline {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--sand-gold);
+            font-weight: 900; 
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .instruction-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 17px; 
+            line-height: 1.6;
+            color: var(--charcoal-soft);
+            opacity: 0.7;
+            max-width: 350px;
+        }
+
+        .form-side {
+            width: 100%;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .login-form {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .input-group {
+            margin-bottom: 40px; 
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 11px; 
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .input-group input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid rgba(46, 26, 71, 0.2); 
+            padding: 12px 0; 
+            font-size: 18px; 
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            color: var(--midnight);
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-bottom: 2px solid var(--midnight);
+        }
+
+        .btn-luxury {
+            background: var(--midnight);
+            color: white;
+            border: none;
+            padding: 22px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.4s;
+        }
+
+        .btn-luxury:hover {
+            background: var(--sand-gold);
+            color: var(--midnight);
+        }
+
+        footer {
+            padding: 3vh 5%;
+            background: #fff;
+            border-top: 1px solid rgba(46, 26, 71, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-highlight {
+            font-size: 11px;
+            font-weight: 900; 
+            letter-spacing: 2px;
+            color: var(--charcoal-soft);
+        }
+
+        .wa-footer {
+            color: var(--midnight);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 900;
+            border-bottom: 2px solid var(--sand-gold);
+        }
+
+        @media (max-width: 850px) {
+            body { height: auto; overflow: auto; }
+            main { 
+                grid-template-columns: 1fr; 
+                padding: 40px 10%;
+                gap: 40px;
+                text-align: center;
+            }
+            .info-side { border-right: none; border-bottom: 1px solid rgba(46, 26, 71, 0.1); padding: 0 0 30px 0; }
+            .info-side .instruction-text { max-width: 100%; }
+            .form-side { justify-content: center; }
+            .brand-name { white-space: normal; font-size: 26px; }
+            footer { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-container">
+            <h1 class="brand-name">Persona Research & Consulting</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="info-side">
+            <span class="tagline">Portal Khusus Murid</span>
+            <p class="instruction-text">Masukkan identitas Anda dan gunakan kata sandi bulan ini untuk memulai simulasi kecermatan.</p>
+        </div>
+
+        <div class="form-side">
+            <form class="login-form" id="studentPortal">
+                <div class="input-group">
+                    <label>Nama Lengkap</label>
+                    <input type="text" id="username" placeholder="Masukkan nama Anda" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Kata Sandi</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-luxury">Buka Materi Soal</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-highlight">MASA AKTIF: HINGGA 1 JULI 2026</div>
+        <a href="https://wa.me/628774255786" class="wa-footer">Admin WA: 0877 4251 5786</a>
+    </footer>
+
+    <script>
+        document.getElementById('studentPortal').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const passValue = document.getElementById('password').value.toLowerCase();
+            const userValue = document.getElementById('username').value;
+            
+            // Konfigurasi Login
+            if(passValue === 'februari') {
+                alert('Akses Berhasil! Selamat belajar, ' + userValue + '.');
+                // Mengarahkan ke file tes kecermatan terbaru Anda
+                window.location.href = 'huruf_hilang2.html';
+            } else {
+                alert('Kata sandi salah. Silakan hubungi admin untuk mendapatkan akses.');
+            }
+        });
+    </script>
+
+</body>
+</html>
